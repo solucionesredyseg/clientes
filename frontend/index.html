@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8" />
+   <title>Directorio de Clientes</title>
+   <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<h1>Directorio de Clientes</h1>
+<form id="formCliente">
+  <input type="text" id="nombre" placeholder="Nombre" required />
+  <input type="text" id="telefono" placeholder="Teléfono" required />
+  <input type="email" id="correo" placeholder="Correo" required />
+  <input type="text" id="empresa" placeholder="Empresa" required />
+<button type="submit">Guardar</button>
+</form>
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Teléfono</th>
+      <th>Correo</th>
+      <th>Empresa</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+<tbody id="tablaClientes"></tbody>
+</table>
+<script src="app.js"></script>
+</body>
+</html>
